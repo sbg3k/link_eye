@@ -1,0 +1,2 @@
+- added checkbox to save or not save current url
+- fixed bug at url editing. apps are updated when url changed
